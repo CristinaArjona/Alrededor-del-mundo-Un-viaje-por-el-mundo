@@ -1,0 +1,1113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260609170333RNHURQ</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260610151325RAIABK</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.1</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Un viaje por el mundo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Bienvenido a este proyecto dedicado a dar la vuelta al mundo con los alumnos/as de 5 años de educación infantil, aunque se trata de un proyecto internivelar donde todos aprendemos colaborativamente. 
+Esperamos que os guste</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1781106527362</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>20260610151326UTIPLM</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUIA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUIA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUIA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20260610151326UTIPLM</odePageId>
+      <odeBlockId>20260610151326HUNFYK</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20260610151326UTIPLM</odePageId>
+          <odeBlockId>20260610151326HUNFYK</odeBlockId>
+          <odeIdeviceId>20260609211017240L3Y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p style="text-align: justify;"><strong>1. Introducción y Justificación</strong><br>Esta Situación de Aprendizaje (SdA) plantea un viaje globalizador de investigación multinivel para la etapa de Educación Infantil durante el segundo trimestre. El aula de 5 años se sumerge en el estudio de dos realidades culturales distintas: Japón e Italia.</p>
+<p style="text-align: justify;">Justificación: El proyecto se justifica en la necesidad de despertar en el alumnado el sentido de pertenencia a un proyecto común de ciclo, promover un aprendizaje globalizado y educar en valores de tolerancia, inclusión y respeto hacia la diversidad cultural, utilizando la competencia digital como un puente seguro, crítico y creativo de aprendizaje.</p>
+<p style="text-align: justify;"><strong>2. Concreción Curricular:<em>&nbsp; </em></strong>al tratarse de Infantil, el aprendizaje es globalizador e implica a las tres áreas clave del currículo:</p>
+<p style="text-align: justify;">Competencias Específicas y Criterios de Evaluación seleccionados:&nbsp;</p>
+<p style="text-align: justify;"><strong>- Área I: Crecimiento en Armonía</strong></p>
+<p style="text-align: center;">Competencias específicas:</p>
+<p style="text-align: justify;">1. Progresar en el conocimiento y control de su cuerpo y en la adquisición de distintas estrategias, adecuando sus acciones a la realidad del entorno de una manera segura, para construir una autoimagen ajustada y positiva.</p>
+<p style="text-align: center;">Criterios de evaluación:</p>
+<p>1.1 Progresar en el conocimiento de su cuerpo ajustando acciones y reacciones y desarrollando el equilibrio, la percepción sensorial y la coordinación en el movimiento</p>
+<p style="text-align: justify;"><strong>- Área II: Descubrimiento y Exploración del Entorno</strong></p>
+<p style="text-align: center;">Competencia específica:</p>
+<p style="text-align: justify;">1. Identificar las características de materiales, objetos y colecciones y establecer relaciones entre ellos, mediante la exploración, la manipulación sensorial, el manejo de herramientas sencillas y el desarrollo de destrezas lógico-matemáticas para descubrir y crear una idea cada vez más compleja del mundo.</p>
+<p style="text-align: justify;">2. Tomar contacto, de manera progresiva, con los procedimientos del método científico y las destrezas del pensamiento computacional básico, a través de procesos de observación y manipulación de elementos del entorno, para iniciarse en su interpretación y responder de forma creativa a las situaciones y retos que se plantean, dando lugar a situaciones de reflexión y debate.</p>
+<p style="text-align: center;">Criterio de evaluación:</p>
+<p>1.5 Organizar su actividad, ordenando las secuencias y utilizando las nociones temporales básicas.</p>
+<p>1.6. Representar el espacio y los objetos a través de relaciones espaciales y geométricas.</p>
+<p><strong>Área III: Comunicación y Representación de la Realidad</strong></p>
+<p style="text-align: center;">competencias específicas:</p>
+<p>1. Manifestar interés por interactuar en situaciones cotidianas a través de la exploración y el uso de su repertorio comunicativo, para expresar sus necesidades e intenciones y responder a las exigencias del entorno.</p>
+<p>2. Interpretar y comprender mensajes y representaciones apoyándose en conocimientos y recursos de su propia experiencia para responder a las demandas del entorno y construir nuevos aprendizajes.</p>
+<p>3. Producir mensajes de manera eficaz, personal y creativa, utilizando diferentes lenguajes, descubriendo los códigos de cada uno de ellos y explorando sus posibilidades expresivas, para responder a diferentes necesidades comunicativas.</p>
+<p style="text-align: center;">Criterios de evaluación:</p>
+<p>1.1 Participar de manera activa, espontánea y respetuosa con las diferencias individuales en situaciones comunicativas de progresiva complejidad, en función de su desarrollo individual</p>
+<p>1.2. Utilizar las posibilidades expresivas de los diferentes lenguajes, ajustando su repertorio comunicativo a las propuestas, a los interlocutores y al contexto, indagando en las posibilidades expresivas de los diferentes lenguajes.</p>
+<p>1.4 Interactuar con distintos recursos digitales, familiarizándose con diferentes medios y herramientas digitales.</p>
+<p>&nbsp;2.1. Interpretar de forma eficaz los mensajes, emociones e intenciones comunicativas de los demás, respetando las diferencias individuales.</p>
+<p>2.2 Interpretar los mensajes transmitidos mediante representaciones o manifestaciones artísticas, también en formato digital, reconociendo la intencionalidad del emisor y mostrando una actitud curiosa y responsable.</p>
+<p>2.4. Conocer costumbres, folklore y tradiciones populares, monumentos, obras arquitectónicas, restos arqueológicos, así como cualquier manifestación artística de Andalucía, mostrando curiosidad y respeto.</p>
+<p>&nbsp;3.3. Evocar y expresar espontáneamente ideas a través del relato oral en un contexto de respeto hacia las diferencias individuales.</p>
+<p style="text-align: center;"><strong>3. Metodología y Organización del Aula</strong><br></p>
+<p style="text-align: justify;">Se aplica el Aprendizaje Basado en Proyectos (ABP) y el Aprendizaje Cooperativo. El rol del docente es de guía y facilitador, proporcionando andamiaje y un entorno seguro.</p>
+<p style="text-align: justify;"><strong>Agrupamientos flexibles:</strong> Se transita de forma dinámica según la tarea: Gran Grupo (Asambleas de debate y motivación), Parejas Cooperativas (Uso de tabletas para co-diseñar y favorecer la salud digital) y Pequeño Grupo (Talleres plásticos manipulativos).<br><strong>Espacios:</strong> El aprendizaje sale de las mesas tradicionales y ocupa el Rincón de la asamblea, el Rincón digital/radio y los Pasillos del centro (transformados en el Museo Final).<br><strong>Gestión de la incertidumbre:</strong> se contempla una organización flexible. Ante problemas técnicos (batería o Wi-Fi), se activa el Plan B analógico (plantillas en papel DIN-A3 que simulan la app), garantizando que el aprendizaje no se detenga.</p>
+<p style="text-align: justify;"><br><strong>4. Diseño Universal para el Aprendizaje (DUA)</strong><br>Para atender a la diversidad de toda la clase de 5 años, el REA y las tareas se diseñan bajo los principios DUA:</p>
+<p style="text-align: justify;"><strong>Múltiples formas de implicación: </strong>Alta motivación a través del misterio de la maleta perdida y la participación activa en el Museo con las familias.<br><strong>Múltiples formas de representación: </strong>La información no es solo textual; se presenta mediante objetos reales manipulables, vídeos cortos filtrados por códigos QR y mapas visuales interactivos (Google Earth).<br><strong>Múltiples formas de acción y expresión:</strong> Los alumnos demuestran lo aprendido por distintas vías: expresión plástica (murales de reciclaje), expresión oral y tecnológica (grabando sus voces en la app de Book Creator), o mediante la interacción social como guías del museo.</p>
+<p style="text-align: justify;"><br><strong>5. Evaluación del Aprendizaje</strong><br>La evaluación es global, continua y formativa, teniendo como técnica principal la observación directa y sistemática. Se implementan tres enfoques:</p>
+<p style="text-align: justify;"><strong>Evaluación Docente (Cualitativa):</strong> Uso de una Lista de Control de triple entrada (Conseguido, En Proceso, No Conseguido) para monitorizar diariamente las actitudes culturales y las destrezas digitales en Book Creator.<br><strong>Evaluación Competencial: </strong>Una Rúbrica analítica de 4 niveles de logro vinculada a los criterios de evaluación de la LOMLOE.<br><strong>Autoevaluación del Alumnado:</strong> Uso de una Diana de Autoevaluación adaptada visualmente con iconos para 5 años. En la asamblea final, los alumnos colorean de forma consciente 4 dimensiones clave: el trabajo en equipo, el cuidado saludable de la tablet, el esfuerzo en el taller y su papel como guías en el museo.</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260609211017240L3Y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>1. Introducción y Justificación</strong><br />Esta Situación de Aprendizaje (SdA) plantea un viaje globalizador de investigación multinivel para la etapa de Educación Infantil durante el segundo trimestre. El aula de 5 años se sumerge en el estudio de dos realidades culturales distintas: Japón e Italia.</p>\n<p style=\"text-align: justify;\">Justificación: El proyecto se justifica en la necesidad de despertar en el alumnado el sentido de pertenencia a un proyecto común de ciclo, promover un aprendizaje globalizado y educar en valores de tolerancia, inclusión y respeto hacia la diversidad cultural, utilizando la competencia digital como un puente seguro, crítico y creativo de aprendizaje.</p>\n<p style=\"text-align: justify;\"><strong>2. Concreción Curricular:<em>  </em></strong>al tratarse de Infantil, el aprendizaje es globalizador e implica a las tres áreas clave del currículo:</p>\n<p style=\"text-align: justify;\">Competencias Específicas y Criterios de Evaluación seleccionados: </p>\n<p style=\"text-align: justify;\"><strong>- Área I: Crecimiento en Armonía</strong></p>\n<p style=\"text-align: center;\">Competencias específicas:</p>\n<p style=\"text-align: justify;\">1. Progresar en el conocimiento y control de su cuerpo y en la adquisición de distintas estrategias, adecuando sus acciones a la realidad del entorno de una manera segura, para construir una autoimagen ajustada y positiva.</p>\n<p style=\"text-align: center;\">Criterios de evaluación:</p>\n<p>1.1 Progresar en el conocimiento de su cuerpo ajustando acciones y reacciones y desarrollando el equilibrio, la percepción sensorial y la coordinación en el movimiento</p>\n<p style=\"text-align: justify;\"><strong>- Área II: Descubrimiento y Exploración del Entorno</strong></p>\n<p style=\"text-align: center;\">Competencia específica:</p>\n<p style=\"text-align: justify;\">1. Identificar las características de materiales, objetos y colecciones y establecer relaciones entre ellos, mediante la exploración, la manipulación sensorial, el manejo de herramientas sencillas y el desarrollo de destrezas lógico-matemáticas para descubrir y crear una idea cada vez más compleja del mundo.</p>\n<p style=\"text-align: justify;\">2. Tomar contacto, de manera progresiva, con los procedimientos del método científico y las destrezas del pensamiento computacional básico, a través de procesos de observación y manipulación de elementos del entorno, para iniciarse en su interpretación y responder de forma creativa a las situaciones y retos que se plantean, dando lugar a situaciones de reflexión y debate.</p>\n<p style=\"text-align: center;\">Criterio de evaluación:</p>\n<p>1.5 Organizar su actividad, ordenando las secuencias y utilizando las nociones temporales básicas.</p>\n<p>1.6. Representar el espacio y los objetos a través de relaciones espaciales y geométricas.</p>\n<p><strong>Área III: Comunicación y Representación de la Realidad</strong></p>\n<p style=\"text-align: center;\">competencias específicas:</p>\n<p>1. Manifestar interés por interactuar en situaciones cotidianas a través de la exploración y el uso de su repertorio comunicativo, para expresar sus necesidades e intenciones y responder a las exigencias del entorno.</p>\n<p>2. Interpretar y comprender mensajes y representaciones apoyándose en conocimientos y recursos de su propia experiencia para responder a las demandas del entorno y construir nuevos aprendizajes.</p>\n<p>3. Producir mensajes de manera eficaz, personal y creativa, utilizando diferentes lenguajes, descubriendo los códigos de cada uno de ellos y explorando sus posibilidades expresivas, para responder a diferentes necesidades comunicativas.</p>\n<p style=\"text-align: center;\">Criterios de evaluación:</p>\n<p>1.1 Participar de manera activa, espontánea y respetuosa con las diferencias individuales en situaciones comunicativas de progresiva complejidad, en función de su desarrollo individual</p>\n<p>1.2. Utilizar las posibilidades expresivas de los diferentes lenguajes, ajustando su repertorio comunicativo a las propuestas, a los interlocutores y al contexto, indagando en las posibilidades expresivas de los diferentes lenguajes.</p>\n<p>1.4 Interactuar con distintos recursos digitales, familiarizándose con diferentes medios y herramientas digitales.</p>\n<p> 2.1. Interpretar de forma eficaz los mensajes, emociones e intenciones comunicativas de los demás, respetando las diferencias individuales.</p>\n<p>2.2 Interpretar los mensajes transmitidos mediante representaciones o manifestaciones artísticas, también en formato digital, reconociendo la intencionalidad del emisor y mostrando una actitud curiosa y responsable.</p>\n<p>2.4. Conocer costumbres, folklore y tradiciones populares, monumentos, obras arquitectónicas, restos arqueológicos, así como cualquier manifestación artística de Andalucía, mostrando curiosidad y respeto.</p>\n<p> 3.3. Evocar y expresar espontáneamente ideas a través del relato oral en un contexto de respeto hacia las diferencias individuales.</p>\n<p style=\"text-align: center;\"><strong>3. Metodología y Organización del Aula</strong><br /></p>\n<p style=\"text-align: justify;\">Se aplica el Aprendizaje Basado en Proyectos (ABP) y el Aprendizaje Cooperativo. El rol del docente es de guía y facilitador, proporcionando andamiaje y un entorno seguro.</p>\n<p style=\"text-align: justify;\"><strong>Agrupamientos flexibles:</strong> Se transita de forma dinámica según la tarea: Gran Grupo (Asambleas de debate y motivación), Parejas Cooperativas (Uso de tabletas para co-diseñar y favorecer la salud digital) y Pequeño Grupo (Talleres plásticos manipulativos).<br /><strong>Espacios:</strong> El aprendizaje sale de las mesas tradicionales y ocupa el Rincón de la asamblea, el Rincón digital/radio y los Pasillos del centro (transformados en el Museo Final).<br /><strong>Gestión de la incertidumbre:</strong> se contempla una organización flexible. Ante problemas técnicos (batería o Wi-Fi), se activa el Plan B analógico (plantillas en papel DIN-A3 que simulan la app), garantizando que el aprendizaje no se detenga.</p>\n<p style=\"text-align: justify;\"><br /><strong>4. Diseño Universal para el Aprendizaje (DUA)</strong><br />Para atender a la diversidad de toda la clase de 5 años, el REA y las tareas se diseñan bajo los principios DUA:</p>\n<p style=\"text-align: justify;\"><strong>Múltiples formas de implicación: </strong>Alta motivación a través del misterio de la maleta perdida y la participación activa en el Museo con las familias.<br /><strong>Múltiples formas de representación: </strong>La información no es solo textual; se presenta mediante objetos reales manipulables, vídeos cortos filtrados por códigos QR y mapas visuales interactivos (Google Earth).<br /><strong>Múltiples formas de acción y expresión:</strong> Los alumnos demuestran lo aprendido por distintas vías: expresión plástica (murales de reciclaje), expresión oral y tecnológica (grabando sus voces en la app de Book Creator), o mediante la interacción social como guías del museo.</p>\n<p style=\"text-align: justify;\"><br /><strong>5. Evaluación del Aprendizaje</strong><br />La evaluación es global, continua y formativa, teniendo como técnica principal la observación directa y sistemática. Se implementan tres enfoques:</p>\n<p style=\"text-align: justify;\"><strong>Evaluación Docente (Cualitativa):</strong> Uso de una Lista de Control de triple entrada (Conseguido, En Proceso, No Conseguido) para monitorizar diariamente las actitudes culturales y las destrezas digitales en Book Creator.<br /><strong>Evaluación Competencial: </strong>Una Rúbrica analítica de 4 niveles de logro vinculada a los criterios de evaluación de la LOMLOE.<br /><strong>Autoevaluación del Alumnado:</strong> Uso de una Diana de Autoevaluación adaptada visualmente con iconos para 5 años. En la asamblea final, los alumnos colorean de forma consciente 4 dimensiones clave: el trabajo en equipo, el cuidado saludable de la tablet, el esfuerzo en el taller y su papel como guías en el museo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20260610151326XDRSAL</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>TAREA 2.1. Comenzamos el proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREA 2.1. Comenzamos el proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREA 2.1. Comenzamos el proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>TAREA 2.1. Comenzamos el proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20260610151326XDRSAL</odePageId>
+      <odeBlockId>20260610151326GBLXQD</odeBlockId>
+      <blockName>Un viaje por el mundo</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20260610151326XDRSAL</odePageId>
+          <odeBlockId>20260610151326GBLXQD</odeBlockId>
+          <odeIdeviceId>20260609192852925PF7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><strong>1. Título descriptivo: </strong>una maleta especial</p>
+<p><strong>2. Centro de interés o temática: </strong>un viaje por países del mundo</p>
+<p><strong>3. Nivel al que va dirigido:</strong> 5 años</p>
+<p><strong>4. Temporalización:</strong> segundo trimestre, del 8 de enero al 13 de marzo</p>
+<p><strong>5. Materia o materias implicadas: </strong>la educación infantil se caracteriza por un aprendizaje globalizador. Es por ello, que este proyecto contempla las distintas áreas de aprendizaje:</p>
+<p style="text-align: left;">Área I. Crecimiento en armonía<br>Área II. descubrimiento y exploración del entorno<br>Área III. Comunicación y representación de la realidad</p>
+<p><strong>6. Idioma: </strong>español</p>
+<p><strong>7. Descripción general de lo que se pretende que el alumnado aprenda o trabaje: </strong>se pretende que el alumnado realice una vuelta por el mundo ya que se trata de un proyecto multinivel que se llevará a cabo en toda la etapa de educación infantil. Cada nivel se encargará de investigar dos países y enseñar a los demás niveles lo aprendido. Finalmente, se realizará en colaboración con los padres un museo que podrán visitar, así como, un video explicativo de la temática.&nbsp;</p>
+<p><strong>8. Justificación de la elección: </strong>se ha considerado que el proyecto destinado a dar una vuelta por el mundo puede ser muy gratificante en esta etapa educativa pues fomenta:</p>
+<p>- Sentido de pertenencia y aprendizaje común: al ser un proyecto de todo el ciclo, los niños/as sienten que forman parte de un proyecto común y se involucran en su creación.<br>- Aprendizaje globalizado: nos permite abordar todas las áreas de aprendizaje<br>- Tolerancia y respeto hacía otras culturas: nos permitirá conocer y valorar otras culturas, respetando sus vestimentas, maneras de comer, de ser, de expresarse, etc, así como, valorar la cultura propia y el conocimiento de nuestras raíces.&nbsp;<br></p>
+<p>Este proyecto nos permitirá fomentar el uso de la competencia digital con nuestro alumnado, buscando y creando recursos en red, como por ejemplo, videos explicativos sobre los países que vamos a investigar. De igual forma, necesitamos indagar en la red para encontrar información necesaria que nos permita adquirir los distintos aprendizajes.</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260609192852925PF7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>1. Título descriptivo: </strong>una maleta especial</p>\n<p><strong>2. Centro de interés o temática: </strong>un viaje por países del mundo</p>\n<p><strong>3. Nivel al que va dirigido:</strong> 5 años</p>\n<p><strong>4. Temporalización:</strong> segundo trimestre, del 8 de enero al 13 de marzo</p>\n<p><strong>5. Materia o materias implicadas: </strong>la educación infantil se caracteriza por un aprendizaje globalizador. Es por ello, que este proyecto contempla las distintas áreas de aprendizaje:</p>\n<p style=\"text-align: left;\">Área I. Crecimiento en armonía<br />Área II. descubrimiento y exploración del entorno<br />Área III. Comunicación y representación de la realidad</p>\n<p><strong>6. Idioma: </strong>español</p>\n<p><strong>7. Descripción general de lo que se pretende que el alumnado aprenda o trabaje: </strong>se pretende que el alumnado realice una vuelta por el mundo ya que se trata de un proyecto multinivel que se llevará a cabo en toda la etapa de educación infantil. Cada nivel se encargará de investigar dos países y enseñar a los demás niveles lo aprendido. Finalmente, se realizará en colaboración con los padres un museo que podrán visitar, así como, un video explicativo de la temática. </p>\n<p><strong>8. Justificación de la elección: </strong>se ha considerado que el proyecto destinado a dar una vuelta por el mundo puede ser muy gratificante en esta etapa educativa pues fomenta:</p>\n<p>- Sentido de pertenencia y aprendizaje común: al ser un proyecto de todo el ciclo, los niños/as sienten que forman parte de un proyecto común y se involucran en su creación.<br />- Aprendizaje globalizado: nos permite abordar todas las áreas de aprendizaje<br />- Tolerancia y respeto hacía otras culturas: nos permitirá conocer y valorar otras culturas, respetando sus vestimentas, maneras de comer, de ser, de expresarse, etc, así como, valorar la cultura propia y el conocimiento de nuestras raíces. <br /></p>\n<p>Este proyecto nos permitirá fomentar el uso de la competencia digital con nuestro alumnado, buscando y creando recursos en red, como por ejemplo, videos explicativos sobre los países que vamos a investigar. De igual forma, necesitamos indagar en la red para encontrar información necesaria que nos permita adquirir los distintos aprendizajes.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20260610151326ROWNUV</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>TAREA 2.3. Protección de datos personales</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREA 2.3. Protección de datos personales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREA 2.3. Protección de datos personales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>TAREA 2.3. Protección de datos personales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20260610151326ROWNUV</odePageId>
+      <odeBlockId>20260610151326BIGADM</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>think_alt</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20260610151326ROWNUV</odePageId>
+          <odeBlockId>20260610151326BIGADM</odeBlockId>
+          <odeIdeviceId>20260609195112025KTC</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start --><div class="exe-image-gallery-template"><!-- Idevice content start -->
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="20260609195112025KTC" title="" href="{{context_path}}/content/resources/20260609195112025KTC/Infografa_Tips_de_Estudio_Ilustrado_Colorido.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/20260609195112025KTC/Infografa_Tips_de_Estudio_Ilustrado_Colorido_thumb.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div><!-- Idevice content end --></div><!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260609195112025KTC","img_0":{"img":"{{context_path}}/content/resources/20260609195112025KTC/Infografa_Tips_de_Estudio_Ilustrado_Colorido.png","thumbnail":"{{context_path}}/content/resources/20260609195112025KTC/Infografa_Tips_de_Estudio_Ilustrado_Colorido_thumb.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20260610151326AIFRVZ</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>TAREA 4.1.Descripción del producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREA 4.1.Descripción del producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREA 4.1.Descripción del producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20260610151326AIFRVZ</odePageId>
+      <odeBlockId>20260610151326WCGUEW</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20260610151326AIFRVZ</odePageId>
+          <odeBlockId>20260610151326WCGUEW</odeBlockId>
+          <odeIdeviceId>20260609195213322JIY</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Puesto que me encuentro en un aula de educación infantil, 5 años, considero que el uso de la mayoría de las aplicaciones para realizar documentos o proyecciones es bastante complejo. Pese a ello, he considerado adecuado el uso de <em>"Book Creator"</em>, ya que se trata un lienzo en blanco donde los niños, con un solo toque, pueden grabar su propia voz explicando qué ha aprendido, añada fotos, dibujos o textos sencillos.</p>
+<p>Se pretende que toda la etapa vaya rellenando de manera colaborativa este libro, de modo que releje todo lo aprendido en clase sobre los distintos países que hemos visitado. Así desde nuestra aula, podremos indagar en los países de los compañeros/as. Una vez elaborado, se compartirá con las familias mediante enlace o código Qr.</p>
+<p>Gracias a esta información previa, cuando llegue la exposición de nuestro producto final en el museo del centro educativo, tanto nosotros como las familias conocerán de primera mano datos curiosos y significativos. Podemos decir que será como llevar un "audioguía" en la visita al museo.&nbsp;</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260609195213322JIY","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Puesto que me encuentro en un aula de educación infantil, 5 años, considero que el uso de la mayoría de las aplicaciones para realizar documentos o proyecciones es bastante complejo. Pese a ello, he considerado adecuado el uso de <em>\"Book Creator\"</em>, ya que se trata un lienzo en blanco donde los niños, con un solo toque, pueden grabar su propia voz explicando qué ha aprendido, añada fotos, dibujos o textos sencillos.</p>\n<p>Se pretende que toda la etapa vaya rellenando de manera colaborativa este libro, de modo que releje todo lo aprendido en clase sobre los distintos países que hemos visitado. Así desde nuestra aula, podremos indagar en los países de los compañeros/as. Una vez elaborado, se compartirá con las familias mediante enlace o código Qr.</p>\n<p>Gracias a esta información previa, cuando llegue la exposición de nuestro producto final en el museo del centro educativo, tanto nosotros como las familias conocerán de primera mano datos curiosos y significativos. Podemos decir que será como llevar un \"audioguía\" en la visita al museo. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20260610151326EPSGRO</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>TAREA 5.1. Curación de contenidos</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREA 5.1. Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREA 5.1. Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20260610151326EPSGRO</odePageId>
+      <odeBlockId>20260610151326FNTLNJ</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20260610151326EPSGRO</odePageId>
+          <odeBlockId>20260610151326FNTLNJ</odeBlockId>
+          <odeIdeviceId>20260609195338894G9S</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src=" https://padlet.com/cristinaarjo3/alrededor-del-mundo-98skv6fvrqitxhhe " size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>20260610151326EPSGRO</odePageId>
+      <odeBlockId>20260610151326ZYFYNQ</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20260610151326EPSGRO</odePageId>
+          <odeBlockId>20260610151326ZYFYNQ</odeBlockId>
+          <odeIdeviceId>20260609203717396EX6</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start --><div class="exe-image-gallery-template"><!-- Idevice content start -->
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="20260609203717396EX6" title="" href="{{context_path}}/content/resources/20260609203717396EX6/qr-code.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/20260609203717396EX6/qr-code_thumb.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div><!-- Idevice content end --></div><!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260609203717396EX6","img_0":{"img":"{{context_path}}/content/resources/20260609203717396EX6/qr-code.png","thumbnail":"{{context_path}}/content/resources/20260609203717396EX6/qr-code_thumb.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20260610151326SOUZNQ</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>TAREA 6.1.Criterios de evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREA 6.1.Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREA 6.1.Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20260610151326SOUZNQ</odePageId>
+      <odeBlockId>20260610151326WRGUWN</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20260610151326SOUZNQ</odePageId>
+          <odeBlockId>20260610151326WRGUWN</odeBlockId>
+          <odeIdeviceId>202606092000045663MA</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/1svRMy2LXoHQGW1yDb0UiMfu13tKjN0U1J4p5qymtSmY/edit?usp=sharing" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20260610151326PPORSU</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>TAREA 7.1 Línea temporal</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREA 7.1 Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREA 7.1 Línea temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20260610151326PPORSU</odePageId>
+      <odeBlockId>20260610151326YLHGHG</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName>chrono</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20260610151326PPORSU</odePageId>
+          <odeBlockId>20260610151326YLHGHG</odeBlockId>
+          <odeIdeviceId>20260609200033619BRE</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start --><div class="exe-image-gallery-template"><!-- Idevice content start -->
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="20260609200033619BRE" title="" href="{{context_path}}/content/resources/20260609200033619BRE/TAREA_7.1._LNEA_TEMPORAL_UN_VIAJE_POR_EL_MUNDO.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/20260609200033619BRE/TAREA_7.1._LNEA_TEMPORAL_UN_VIAJE_POR_EL_MUNDO_thumb.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div><!-- Idevice content end --></div><!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260609200033619BRE","img_0":{"img":"{{context_path}}/content/resources/20260609200033619BRE/TAREA_7.1._LNEA_TEMPORAL_UN_VIAJE_POR_EL_MUNDO.png","thumbnail":"{{context_path}}/content/resources/20260609200033619BRE/TAREA_7.1._LNEA_TEMPORAL_UN_VIAJE_POR_EL_MUNDO_thumb.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20260610151326LFDQFQ</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>TAREA 8.1 Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREA 8.1 Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TAREA 8.1 Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20260610151326LFDQFQ</odePageId>
+      <odeBlockId>20260610151326OHWFIA</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20260610151326LFDQFQ</odePageId>
+          <odeBlockId>20260610151326OHWFIA</odeBlockId>
+          <odeIdeviceId>202606092007444460NG</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start --><div class="exe-image-gallery-template"><!-- Idevice content start -->
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="202606092007444460NG" title="" href="{{context_path}}/content/resources/202606092007444460NG/1.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/202606092007444460NG/1_thumb.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_1" class="imageContainer"> <a idevice-id="202606092007444460NG" title="" href="{{context_path}}/content/resources/202606092007444460NG/2.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/202606092007444460NG/2_thumb.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_2" class="imageContainer"> <a idevice-id="202606092007444460NG" title="" href="{{context_path}}/content/resources/202606092007444460NG/Lista_de_control.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/202606092007444460NG/Lista_de_control_thumb.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_3" class="imageContainer"> <a idevice-id="202606092007444460NG" title="" href="{{context_path}}/content/resources/202606092007444460NG/4.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/202606092007444460NG/4_thumb.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div><div id="imageContainer_4" class="imageContainer"> <a idevice-id="202606092007444460NG" title="" href="{{context_path}}/content/resources/202606092007444460NG/Diana_de_autoevaluacin.png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/202606092007444460NG/Diana_de_autoevaluacin_thumb.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div><!-- Idevice content end --></div><!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202606092007444460NG","img_0":{"img":"{{context_path}}/content/resources/202606092007444460NG/1.png","thumbnail":"{{context_path}}/content/resources/202606092007444460NG/1_thumb.png","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_3":{"img":"{{context_path}}/content/resources/202606092007444460NG/2.png","thumbnail":"{{context_path}}/content/resources/202606092007444460NG/2_thumb.png","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_1":{"img":"{{context_path}}/content/resources/202606092007444460NG/Lista_de_control.png","thumbnail":"{{context_path}}/content/resources/202606092007444460NG/Lista_de_control_thumb.png","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_4":{"img":"{{context_path}}/content/resources/202606092007444460NG/4.png","thumbnail":"{{context_path}}/content/resources/202606092007444460NG/4_thumb.png","title":"","linktitle":"","author":"","linkauthor":"","license":""},"img_2":{"img":"{{context_path}}/content/resources/202606092007444460NG/Diana_de_autoevaluacin.png","thumbnail":"{{context_path}}/content/resources/202606092007444460NG/Diana_de_autoevaluacin_thumb.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>20260610151326LJMLRM</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>20260610151326LJMLRM</odePageId>
+      <odeBlockId>20260610151326IQQABB</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>20260610151326LJMLRM</odePageId>
+          <odeBlockId>20260610151326IQQABB</odeBlockId>
+          <odeIdeviceId>20260609211344388Z0Z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p><strong>Autoría:&nbsp;</strong>Cristina Arjona Hernández</p>
+<p><strong>Descripción:&nbsp;</strong>situación de aprendizaje internivelar dedicada al conocimiento del mundo mediante algunos de sus países.&nbsp;</p>
+<p><strong>Licencia de uso: &nbsp;</strong><em>"Licencia Creative Commons Atribución-CompartirIgual (CC BY-SA)"</em></p>
+<p><strong>Botón para la descarga del archivo editable: </strong><em>"Haz clic aquí para descargar el archivo fuente (.elp)": &nbsp;<a href="https://drive.google.com/file/d/1J7gw4xMG-L_sKKO6_FLUojm4PuaZIrdP/view?usp=sharing">https://drive.google.com/file/d/1J7gw4xMG-L_sKKO6_FLUojm4PuaZIrdP/view?usp=sharing</a>&nbsp;</em></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260609211344388Z0Z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría: </strong>Cristina Arjona Hernández</p>\n<p><strong>Descripción: </strong>situación de aprendizaje internivelar dedicada al conocimiento del mundo mediante algunos de sus países. </p>\n<p><strong>Licencia de uso:  </strong><em>\"Licencia Creative Commons Atribución-CompartirIgual (CC BY-SA)\"</em></p>\n<p><strong>Botón para la descarga del archivo editable: </strong><em>\"Haz clic aquí para descargar el archivo fuente (.elp)\":  <a href=\"https://drive.google.com/file/d/1J7gw4xMG-L_sKKO6_FLUojm4PuaZIrdP/view?usp=sharing\">https://drive.google.com/file/d/1J7gw4xMG-L_sKKO6_FLUojm4PuaZIrdP/view?usp=sharing</a> </em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
